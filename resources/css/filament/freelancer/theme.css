@@ -1,0 +1,8 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/Freelancer/**/*';
+@source '../../../../resources/views/filament/freelancer/**/*';
+@source '../../../../resources/views/filament/infolists/components/**/*';
+
+@import '../../../../vendor/filament/filament/dist/theme.css';
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
