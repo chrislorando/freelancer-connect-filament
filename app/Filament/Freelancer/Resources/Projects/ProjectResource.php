@@ -65,6 +65,7 @@ class ProjectResource extends Resource
         return parent::getRecordRouteBindingEloquentQuery()
             ->withoutGlobalScopes([
                 SoftDeletingScope::class,
-            ]);
+            ])
+            ->where('status', \App\Enums\ProjectStatus::OPEN);
     }
 }

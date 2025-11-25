@@ -28,9 +28,9 @@ enum ProjectStatus: string implements HasLabel, HasColor, HasIcon
     public function getColor(): string|array|null
     {
         return match ($this) {
-            self::OPEN => 'success',
+            self::OPEN => 'primary',
             self::ASSIGNED => 'warning',
-            self::IN_PROGRESS => 'info',
+            self::IN_PROGRESS => 'warning',
             self::COMPLETED => 'success',
             self::CANCELLED => 'danger',
         };

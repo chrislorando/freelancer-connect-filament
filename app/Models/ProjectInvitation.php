@@ -12,16 +12,8 @@ class ProjectInvitation extends Model
     protected $fillable = [
         'project_id',
         'user_id',
-        'invited_at',
-        'viewed_at',
-        'is_excluded',
     ];
 
-    protected $casts = [
-        'invited_at' => 'datetime',
-        'viewed_at' => 'datetime',
-        'is_excluded' => 'boolean',
-    ];
 
     public function project()
     {

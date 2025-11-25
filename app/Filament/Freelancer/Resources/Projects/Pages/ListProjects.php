@@ -18,4 +18,10 @@ class ListProjects extends ListRecords
             Action::make('saved_job')->label('Saved Jobs')->icon('heroicon-o-heart')->button(),
         ];
     }
+
+    protected function getTableQuery(): \Illuminate\Database\Eloquent\Builder
+    {
+        return \App\Models\Project::query()
+            ->where('status', \App\Enums\ProjectStatus::OPEN);
+    }
 }

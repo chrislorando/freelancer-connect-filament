@@ -14,9 +14,6 @@ return new class extends Migration {
             $table->id();
             $table->foreignId('project_id')->constrained('projects')->cascadeOnDelete();
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
-            $table->timestamp('invited_at')->useCurrent();
-            $table->timestamp('viewed_at')->nullable();
-            $table->boolean('is_excluded')->default(false); // For excluded freelancers
             $table->timestamps();
 
             // Prevent duplicate invitations
