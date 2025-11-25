@@ -10,6 +10,7 @@ A concept-level prototype built by interpreting the high-level idea from a publi
 
 -   Admin and Freelancer roles and panel
 -   Job creation, listing, and request flow
+-   Project invitation system
 -   Notifications (email and in-app)
 -   Basic authentication
 -   Minimal functional UI

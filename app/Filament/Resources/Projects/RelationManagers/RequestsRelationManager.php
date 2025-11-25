@@ -30,6 +30,7 @@ class RequestsRelationManager extends RelationManager
     public function table(Table $table): Table
     {
         return $table
+            ->heading(null)
             ->columns([
                 TextColumn::make('user.name')
                     ->label('Freelancer')

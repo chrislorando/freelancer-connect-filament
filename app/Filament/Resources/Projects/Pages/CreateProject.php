@@ -14,17 +14,17 @@ class CreateProject extends CreateRecord
 
     protected function afterCreate()
     {
-        $data = $this->getRecord();
-        $recipients = User::where('role', 'freelancer')->get();
-        Notification::make()
-            ->title("New job:{$data->title}")
-            ->success()
-            ->actions([
-                Action::make('view')
-                    ->button()
-                    ->url(ProjectResource::getUrl(name: 'view', panel: 'freelancer', parameters: ['record' => $data->slug]))
-                    ->markAsRead(),
-            ])
-            ->sendToDatabase($recipients);
+        // $data = $this->getRecord();
+        // $recipients = User::where('role', 'freelancer')->get();
+        // Notification::make()
+        //     ->title("New job:{$data->title}")
+        //     ->success()
+        //     ->actions([
+        //         Action::make('view')
+        //             ->button()
+        //             ->url(ProjectResource::getUrl(name: 'view', panel: 'freelancer', parameters: ['record' => $data->slug]))
+        //             ->markAsRead(),
+        //     ])
+        //     ->sendToDatabase($recipients);
     }
 }

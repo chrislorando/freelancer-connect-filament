@@ -6,6 +6,7 @@ use App\Filament\Resources\Projects\Pages\CreateProject;
 use App\Filament\Resources\Projects\Pages\EditProject;
 use App\Filament\Resources\Projects\Pages\ListProjects;
 use App\Filament\Resources\Projects\Pages\ViewProject;
+use App\Filament\Resources\Projects\RelationManagers\InvitationsRelationManager;
 use App\Filament\Resources\Projects\RelationManagers\RequestsRelationManager;
 use App\Filament\Resources\Projects\Schemas\ProjectForm;
 use App\Filament\Resources\Projects\Schemas\ProjectInfolist;
@@ -47,6 +48,7 @@ class ProjectResource extends Resource
     public static function getRelations(): array
     {
         return [
+            InvitationsRelationManager::class,
             RequestsRelationManager::class,
         ];
     }
